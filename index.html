@@ -144,6 +144,22 @@ mark{background:#ffc92866;color:inherit;border-radius:6px;padding:0 4px;font-wei
 .speed button{border:2px solid var(--line);border-radius:999px;padding:4px 14px;min-height:40px;background:var(--bg);font-weight:600}.speed button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
 .wd.now{background:var(--pink);color:#fff}
 .hero.swap{animation:swp .6s ease-out}@keyframes swp{from{opacity:.2;transform:scale(.97)}}
+.parts{display:grid;gap:14px;margin:14px 0 16px;text-align:left}
+.part{position:relative;background:var(--bg);border-radius:20px;overflow:hidden;border:3px solid var(--line)}
+.pimg{position:relative;aspect-ratio:2.2/1}.pimg svg{position:absolute;inset:0;width:100%;height:100%}
+.pbody{padding:8px 10px 12px;direction:ltr}.pbody .sn{font-size:clamp(18px,4.6vw,21px);line-height:1.7}
+.k-comic{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.k-comic .part{border:4px solid #1b2b40;border-radius:14px;background:#fff;color:#10322d}
+.pn{position:absolute;top:8px;left:8px;z-index:2;width:34px;height:34px;border-radius:50%;background:#fff;border:3px solid #1b2b40;display:grid;place-items:center;font-weight:800;color:#1b2b40}
+.k-comic .cap{background:#cde9fb;border-radius:10px;margin:4px 0}
+.bub{position:relative;background:#fff;border:3px solid #1b2b40;border-radius:18px;margin:12px 0 6px 6px}.bub::before{content:"";position:absolute;top:-12px;left:22px;border:10px solid transparent;border-bottom-color:#1b2b40;border-top:0}
+.who{display:inline-block;background:var(--pink);color:#fff;border-radius:999px;padding:0 10px;margin-right:6px;font-size:14px;direction:rtl}
+.k-blog .part{background:var(--card);box-shadow:0 5px 0 var(--line)}.pby{display:flex;align-items:center;gap:8px;padding:10px 12px 0;direction:ltr}.pby .av{font-family:var(--emo);font-size:30px;width:44px;height:44px;border-radius:50%;background:#ffc92855;display:grid;place-items:center}.pby small{color:var(--soft)}
+.ph{margin:6px 12px 0;font-size:24px;line-height:1.15;color:var(--pink)}.k-cards .ph{color:#fff;background:var(--teal);margin:0;padding:8px 12px}.k-cards .part:nth-child(1) .ph{background:#f08a00}.k-cards .part:nth-child(3) .ph{background:#e8197d}.k-cards .part:nth-child(4) .ph{background:#2a7de1}
+.shd{font-weight:800;color:var(--teal);font-size:18px!important;background:#0f8a7a14;border-radius:10px}
+.wd.adv{background:#7a4fd622;color:#7a4fd6;font-weight:800;border-bottom:3px solid #7a4fd6}
+.ordl{min-height:60px;border:3px dashed var(--line);border-radius:18px;padding:8px;display:grid;gap:8px;margin:10px 0}.ordl.wrong{animation:shake .35s}
+.ordc{display:grid;gap:8px}.oev{background:#ffe9a6;color:#3d2c00;border-radius:14px;padding:10px 14px;text-align:left;font-size:18px;font-weight:600;box-shadow:0 4px 0 #c99a10;min-height:48px;display:flex;align-items:center;gap:10px}.oev.used{display:none}.oev.on{background:var(--teal);color:#fff;box-shadow:0 4px 0 #0a5f54}
+.onn{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center;font-weight:800}
 .note{color:var(--soft);font-size:14px;text-align:center;margin-top:22px}
 @media(max-width:600px){.opt .e{font-size:38px}.slot{width:38px;height:50px;font-size:24px}.tile{height:52px;font-size:23px}.mascot{width:64px;height:64px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -468,7 +484,44 @@ strong:{e:'💪',t:'a',m:'pulse',ar:'قوي'},kind:{e:'💗',t:'a',m:'beat',ar:'
 
 Object.assign(DICT,{did:'فعل مساعد للماضي (did not: لم)',"twain's":'الخاص بمارك توين',from:'من',years:'سنوات',ago:'مضت / قبل',town:'بلدة',close:'قريب',as:'عندما كان / كـ',job:'وظيفة',grew:'كبر',up:'أعلى (grew up: كبر)',also:'أيضاً',moved:'انتقل',different:'مختلف',parts:'أجزاء / مناطق',california:'كاليفورنيا (ولاية أمريكية)',connecticut:'كونيتيكت (ولاية أمريكية)',knew:'عرف',trips:'رحلات',around:'حول',world:'العالم',childhood:'الطفولة','best-known':'الأشهر',books:'كتب',adventures:'مغامرات',huckleberry:'هاكلبيري (اسم)',because:'لأن',imagination:'خيال',enjoy:'يستمتع',going:'الذهاب',climbing:'التسلّق',getting:'الوقوع / الحصول',trouble:'مشكلة / ورطة',sometimes:'أحياناً',dangerous:'خطير',situations:'مواقف',other:'الآخرون',children:'الأطفال',thought:'اعتقد',great:'رائع','grown-ups':'الكبار',that:'ذلك',worry:'يقلق',today:'اليوم',still:'ما زال',read:'قرأ / يقرأ',who:'من',your:'لك / خاصتك',two:'اثنان',boys:'أولاد',boy:'ولد',mark:'مارك (اسم)',twain:'توين (اسم)','1835':'سنة ١٨٣٥',missouri:'ميزوري (ولاية أمريكية)',mississippi:'المسيسيبي (نهر كبير في أمريكا)',later:'لاحقاً / فيما بعد',tom:'توم (اسم)',sawyer:'سوير (اسم عائلة)',huck:'هاك (اسم)',finn:'فِن (اسم عائلة)',not:'ليس / لا',"tom's":'الخاص بتوم',anything:'أي شيء'});
 RSCN['3'].push(['river','✍️ ⛵ 📚']);
-U.forEach(u=>{u.rules=RULES[u.id];u.reads=[READ[u.id],READ2[u.id],READ3[u.id]].filter(Boolean);u.reads.forEach((r,i)=>{const c=RSCN[u.id][i];r.s=c[0];r.a=c[1]});u.sc=USCN[u.id];});
+const READ4=[
+{t:'Surprise, Surprise!',ar:'قصة مصوّرة — الكتاب صفحة ٥٠',kind:'comic',s:'street',a:'👦 🐈 🧒',
+parts:[
+{n:1,s:'party',a:'🎓 👦 🧒',lines:['Charlie is Peter\'s older cousin. He is finishing high school, and his graduation is today. So Peter and his cousin Colin went to the shopping mall to find a present for him.']},
+{n:2,s:'shop',a:'👦 📚 🧒',lines:['First, the boys looked in a bookstore.',{who:'Peter',t:'Hmm, I think Charlie would like a video game.'},{who:'Colin',t:'There is a new shop that sells video games. Let\'s go there!'}]},
+{n:3,s:'street',a:'🧒 🐈 👦',lines:['When they came out of the bookstore, Colin saw a little cat.',{who:'Colin',t:'Look, Peter! A cat!'},'Peter looked around for the cat\'s owner, but nobody was there.',{who:'Peter',t:'Come on. Let\'s go and buy Charlie\'s present.'}]},
+{n:4,s:'shop',a:'👦 🎮 🧑‍💼',lines:['In the new shop, they found a great video game for Charlie. It cost 20 dollars. They paid for it and left the shop.']},
+{n:5,s:'street',a:'👦 🛍️ 🐈',lines:['The boys decided to walk home. They talked about Charlie\'s graduation all the way. They didn\'t see the little cat walking behind them!']},
+{n:6,s:'party',a:'👧 🐈 🎉',lines:[{who:'Peter',t:'We\'re home!'},'Charlie, Lily, and Sophie came to the door.',{who:'Sophie',t:'Did you buy Charlie a cat?'},{who:'Colin',t:'Oh no! The cat followed us from the shopping mall!'},{who:'Kids',t:'Mom, we have a surprise for you!'}]}],
+q:['ORD|Peter and Colin went shopping to buy a present for Charlie.|They went into a bookstore, but they didn\'t buy anything there.|Colin saw a little cat outside the bookstore.|They bought a video game for Charlie in another shop.|They walked home and didn\'t see the cat behind them.|The little cat followed Peter and Colin home.','Why did Peter and Colin go shopping?|to buy a present for Charlie|to buy food|to see a movie','What did they buy?|a video game|a book|a cat','How much was the present?|20 dollars|10 dollars|50 dollars','Who saw the little cat?|Colin|Sophie|Charlie','Where did the cat follow them from?|the shopping mall|the school|the park']},
+{t:'My Favorite Hobby',ar:'مدوّنة الهوايات — الكتاب صفحة ٥٤',kind:'blog',ask:'ولد أم بنت أم كلاهما؟',s:'room',a:'🎲 👦 🎹',
+hl:['happily','carefully','quickly','luckily','quietly','loudly'],
+parts:[
+{s:'room',a:'🎲 👦 🏆',by:'Jim',av:'👦',h:'Dominoes Are Great!',lines:['Board games are my favorite hobby. I think they are really exciting. When I was little, I played easy games like snakes and ladders. I played happily with my brothers and my grandparents, and I learned lots of games. They weren\'t hard, and we had fun playing together. Now I like difficult games, like dominoes. I always think before every move, because it is important to play carefully. After school, I play dominoes at a club, and on weekends I play in competitions. My brothers like sports competitions. They run quickly and they usually win their races.']},
+{s:'room',a:'🎹 👧 🎸',by:'Emma',av:'👧',h:'The Piano Is My Favorite!',lines:['I love playing the piano. People say it is a difficult instrument, but luckily, I play it very well. I started when I was five years old. It wasn\'t easy, because my fingers were very small. I have piano lessons after school on Tuesdays, and I practice at home every day too. I always play new songs carefully, so I don\'t make mistakes. I really enjoy my music. My brother loves his guitar, but he plays it loudly. I don\'t like that, because nobody can hear the piano! I usually ask him to play quietly. Everyone in my family loves music, because it is relaxing and fun!']}],
+q:['This child thinks their hobby is exciting.|Boy|Girl|Both','This child says they play very well.|Girl|Boy|Both','This child started their hobby when they were younger.|Both|Boy|Girl','This child practices every day.|Girl|Boy|Both','This child plays carefully.|Both|Boy|Girl','This child does their hobby after school.|Both|Boy|Girl','This child plays in competitions.|Boy|Girl|Both','Their family enjoys this hobby too.|Both|Boy|Girl','How does Emma\'s brother play the guitar?|loudly|quietly|carefully','How do Jim\'s brothers run?|quickly|slowly|carefully']},
+{t:'Games from the Past',ar:'ألعاب من الماضي — الكتاب صفحة ٥٦',kind:'cards',s:'day',a:'🧒 🕰️ 👧',
+parts:[
+{s:'day',a:'🧒 🕰️ 👧',h:'Games from the Past',lines:['People played all of these games a long time ago, and children still love them today.']},
+{s:'day',a:'🔢 🦶 🪨',h:'Hopscotch',lines:[{sh:'How is it played?'},'Players draw nine squares with numbers on the ground outside, using chalk. A player throws a small marker onto one square. Then the player hops on one foot, carefully, onto each open square. When they get to the marker, they pick it up.',{sh:'When was it first played?'},'People played this game in 3,000 B.C.']},
+{s:'day',a:'🙈 🏃 🧒',h:'Blind Man\'s Bluff',lines:[{sh:'How is it played?'},'This game is like tag, and children play it outside. One player wears a blindfold and tries to catch one of the other players. The other players run away quickly. They try to make the player with the blindfold change direction, so they don\'t get caught.',{sh:'When was it first played?'},'Children played this game in ancient Greece.']},
+{s:'day',a:'🏐 🤾 🏃',h:'Dodgeball',lines:[{sh:'How is it played?'},'Lots of people play this game together. One person has the ball. They throw the ball and try to hit another player.',{sh:'When was it first played?'},'People in Africa played it more than 200 years ago. They played it with big rocks, not balls!']}],
+q:['How do players mark a square in hopscotch?|They throw a small marker onto it.|They draw a star on it.|They kick a ball onto it.','How do players move to the next square in hopscotch?|They hop on one foot.|They run fast.|They walk backwards.','How is blind man\'s bluff like tag?|One player tries to catch the others.|Players throw a ball.|Players draw squares.','How is blind man\'s bluff different from tag?|One player wears a blindfold.|It is played inside.|Nobody runs.','How many players are there in dodgeball?|lots of people|two people|one person','What did people use to play dodgeball 200 years ago?|big rocks|small balls|chalk','Where was blind man\'s bluff first played?|in ancient Greece|in Africa|in America']}
+];
+const PITCH={Peter:1.25,Colin:1.0,Sophie:1.5,Lily:1.45,Charlie:.85,Kids:1.35,Jim:1.15,Emma:1.4};
+const WHOAR={Peter:'بيتر',Colin:'كولن',Sophie:'صوفي',Kids:'الأطفال معاً'};
+Object.assign(OPTPIC,{Boy:'👦',Girl:'👧',Both:'👦👧'});
+Object.assign(DICT,{'20':'عشرون',them:'هم (مفعول)',no:'لا',us:'نحن (مفعول)',win:'يفوز',their:'لهم / خاصتهم',how:'كيف',using:'باستخدام',one:'واحد',has:'لديه',"peter's":'الخاص ببيتر',peter:'بيتر (اسم)',colin:'كولن (اسم)',charlie:'تشارلي (اسم)',"charlie's":'الخاص بتشارلي',lily:'ليلي (اسم)',sophie:'صوفي (اسم)',older:'أكبر سناً',finishing:'يُنهي',high:'عالية (high school: المدرسة الثانوية)',graduation:'حفل التخرّج',so:'لذلك',mall:'مركز تسوّق',find:'يجد',present:'هدية',boys:'الأولاد',looked:'نظر / بحث',bookstore:'مكتبة لبيع الكتب',hmm:'امم',would:'سوف / قد',video:'فيديو',game:'لعبة',shop:'متجر',sells:'يبيع',"let's":'هيا بنا',came:'جاء / خرج',out:'خارج',cat:'قطة',"cat's":'الخاص بالقطة',owner:'المالك',nobody:'لا أحد',come:'تعال',on:'هيّا (come on)',buy:'يشتري',found:'وجد',cost:'كلّف / سعره',dollars:'دولارات',paid:'دفع',left:'غادر',decided:'قرّر',talked:'تحدّث',way:'الطريق',"didn't":'لم',behind:'خلف',"we're":'نحن',door:'الباب',followed:'تبع / لحق',oh:'أوه',surprise:'مفاجأة',mom:'أمي',hobby:'هواية',board:'لوح (board games: ألعاب الطاولة)',think:'أعتقد / أفكّر',really:'حقاً',exciting:'مثير',easy:'سهل',snakes:'ثعابين',ladders:'سلالم',grandparents:'الأجداد',learned:'تعلّم',"weren't":'لم تكن',hard:'صعب',difficult:'صعب',dominoes:'الدومينو',before:'قبل',move:'حركة / نقلة',important:'مهم',club:'نادٍ',weekends:'عطلات نهاية الأسبوع',competitions:'مسابقات',sports:'رياضة',usually:'عادةً',races:'سباقات',piano:'بيانو',say:'يقولون',instrument:'آلة موسيقية',luckily:'لحسن الحظ',well:'جيداً',started:'بدأ',five:'خمسة',"wasn't":'لم يكن',fingers:'أصابع',lessons:'دروس',tuesdays:'أيام الثلاثاء',practice:'أتدرّب',songs:'أغانٍ',mistakes:'أخطاء',guitar:'جيتار',loudly:'بصوت عالٍ',hear:'يسمع',ask:'أطلب',quietly:'بهدوء',everyone:'الجميع',relaxing:'مريح',all:'كل',these:'هذه',games:'ألعاب',long:'طويل',ago:'مضى',draw:'يرسم',nine:'تسعة',squares:'مربعات',numbers:'أرقام',ground:'الأرض',chalk:'طباشير',player:'لاعب',players:'لاعبون',throws:'يرمي',marker:'علامة / حجر صغير',onto:'على',square:'مربع',hops:'يقفز على قدم واحدة',foot:'قدم',each:'كل',open:'فارغ / مفتوح',get:'يصل',pick:'يلتقط',people:'الناس',played:'لعب',"b.c":'قبل الميلاد',tag:'لعبة المطاردة',wears:'يلبس',blindfold:'عُصابة على العينين',tries:'يحاول',catch:'يمسك',away:'بعيداً',change:'يغيّر',direction:'الاتجاه',caught:'يُمسَك',ancient:'قديم',greece:'اليونان',together:'معاً',person:'شخص',ball:'كرة',throw:'يرمي',hit:'يضرب / يصيب',another:'آخر',africa:'أفريقيا',rocks:'صخور',balls:'كرات','3,000':'ثلاثة آلاف','200':'مئتان',blind:'أعمى',"man's":'الرجل',bluff:'خدعة',hopscotch:'لعبة الحجلة',dodgeball:'لعبة كرة المراوغة',great:'رائع',favorite:'مفضّل',jim:'جيم (اسم)',emma:'إيما (اسم)'});
+Object.assign(VIS,{cat:{e:'🐈',t:'n',m:'walk',ar:'قطة'},present:{e:'🎁',t:'n',m:'pop',ar:'هدية'},bookstore:{e:'📚',t:'n',m:'pop',ar:'مكتبة'},shop:{e:'🏪',t:'n',m:'pop',ar:'متجر'},mall:{e:'🏬',t:'n',m:'pop',ar:'مركز تسوّق'},graduation:{e:'🎓',t:'n',m:'jump',ar:'حفل التخرّج'},door:{e:'🚪',t:'n',m:'pop',ar:'باب'},dollars:{e:'💵',t:'n',m:'spin',ar:'دولارات'},
+found:{e:'🔍',t:'v',m:'pulse',ar:'وجد',b:'find'},sells:{e:'🏷️',t:'v',m:'pop',ar:'يبيع',b:'sell'},buy:{e:'🛍️',t:'v',m:'pop',ar:'يشتري'},paid:{e:'💳',t:'v',m:'slide',ar:'دفع',b:'pay'},left:{e:'🚪',t:'v',m:'walk',ar:'غادر',b:'leave'},followed:{e:'🐾',t:'v',m:'walk',ar:'تبع',b:'follow'},talked:{e:'🗣️',t:'v',m:'shake',ar:'تحدّث',b:'talk'},looked:{e:'👀',t:'v',m:'slide',ar:'نظر / بحث',b:'look'},decided:{e:'🤔',t:'v',m:'pulse',ar:'قرّر',b:'decide'},came:{e:'🚶',t:'v',m:'walk',ar:'جاء',b:'come'},
+dominoes:{e:'🁢',t:'n',m:'spin',ar:'دومينو'},piano:{e:'🎹',t:'n',m:'shake',ar:'بيانو'},guitar:{e:'🎸',t:'n',m:'shake',ar:'جيتار'},fingers:{e:'🖐️',t:'n',m:'shake',ar:'أصابع'},competitions:{e:'🏆',t:'n',m:'pop',ar:'مسابقات'},races:{e:'🏁',t:'n',m:'walk',ar:'سباقات'},club:{e:'🏢',t:'n',m:'pop',ar:'نادٍ'},
+learned:{e:'🧠',t:'v',m:'pulse',ar:'تعلّم',b:'learn'},practice:{e:'🔁',t:'v',m:'spin',ar:'يتدرّب'},started:{e:'🚀',t:'v',m:'up',ar:'بدأ',b:'start'},hear:{e:'👂',t:'v',m:'pulse',ar:'يسمع'},ask:{e:'🙋',t:'v',m:'pop',ar:'يطلب'},
+happily:{e:'😊',t:'x',m:'jump',ar:'بسعادة (ظرف)'},carefully:{e:'🧐',t:'x',m:'pulse',ar:'بحذر (ظرف)'},quickly:{e:'🐇',t:'x',m:'walk',ar:'بسرعة (ظرف)'},luckily:{e:'🍀',t:'x',m:'spin',ar:'لحسن الحظ (ظرف)'},quietly:{e:'🤫',t:'x',m:'shrink',ar:'بهدوء (ظرف)'},loudly:{e:'📢',t:'x',m:'shake',ar:'بصوت عالٍ (ظرف)'},
+chalk:{e:'🖍️',t:'n',m:'write',ar:'طباشير'},squares:{e:'🔲',t:'n',m:'pop',ar:'مربعات'},hops:{e:'🦶',t:'v',m:'jump',ar:'يحجل',b:'hop'},throws:{e:'🤾',t:'v',m:'kick',ar:'يرمي',b:'throw'},throw:{e:'🤾',t:'v',m:'kick',ar:'يرمي'},catch:{e:'🙌',t:'v',m:'clap',ar:'يمسك'},blindfold:{e:'🙈',t:'n',m:'pop',ar:'عُصابة العينين'},rocks:{e:'🪨',t:'n',m:'fall',ar:'صخور'},ball:{e:'⚽',t:'n',m:'jump',ar:'كرة'},hit:{e:'💥',t:'v',m:'kick',ar:'يصيب'},greece:{e:'🏛️',t:'n',m:'pop',ar:'اليونان'},africa:{e:'🌍',t:'n',m:'spin',ar:'أفريقيا'},draw:{e:'🖍️',t:'v',m:'write',ar:'يرسم'},pick:{e:'🤏',t:'v',m:'up',ar:'يلتقط'}});
+
+const joinParts=r=>r.parts.flatMap(p=>p.lines.map(l=>typeof l==='string'?l:l.who?l.who+': '+l.t:l.sh)).join(' ');
+READ4.forEach(r=>r.text=joinParts(r));
+U.forEach(u=>{u.rules=RULES[u.id];u.reads=[READ[u.id],READ2[u.id],READ3[u.id]].filter(Boolean);u.reads.forEach((r,i)=>{const c=RSCN[u.id][i];r.s=c[0];r.a=c[1]});if(u.id==='4')u.reads.push(...READ4);u.sc=USCN[u.id];});
 U.forEach(u=>{u.W=u.words.split('\n').map(l=>{const [en,ar,p]=l.split('|');return{en,ar,p}})});
 
 const ICON={
@@ -549,6 +602,8 @@ function scene(type,actors){
   if(T==='room'||T==='party'){const wall=T==='room'?'#ffe9cf':'#ffe1ee';bg+=`<rect width="400" height="150" fill="${wall}"/><rect x="34" y="26" width="92" height="74" rx="6" fill="#fff"/><rect x="40" y="32" width="80" height="62" rx="3" fill="#9fdcff"/><circle cx="104" cy="50" r="9" fill="#ffd23f"/><path d="M40 94 Q70 70 120 90 V94z" fill="#7fcf86"/><path d="M80 32 V94 M40 63 H120" stroke="#fff" stroke-width="4"/><rect x="290" y="34" width="70" height="50" rx="4" fill="#fff"/><rect x="296" y="40" width="58" height="38" fill="${T==='room'?'#ffb27a':'#b28cff'}" opacity=".7"/><rect y="148" width="400" height="52" fill="#c98d5a"/>${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${i*55} 148 V200" stroke="#b37a4b" stroke-width="2"/>`).join('')}<rect y="146" width="400" height="5" fill="#fff" opacity=".7"/>`;
     if(T==='party')bg+=`<path d="M0 12 Q100 40 200 12 T400 12" fill="none" stroke="#e8197d" stroke-width="2"/>${[30,80,130,180,230,280,330,380].map((x,i)=>`<path d="M${x-8} ${16+Math.abs(Math.sin(x/64))*14} l8 14 l8 -14z" fill="${['#ffd23f','#2a7de1','#1fa45a','#e8197d'][i%4]}"/>`).join('')}`}
   if(T==='river')bg+=sun(340,40,20)+cloud(100,40,1)+cloud(250,28,.7)+`<path d="M0 112 Q100 92 200 108 T400 100 V200 H0z" fill="#8fd47f"/><rect y="122" width="400" height="40" fill="#3aa7d8"/><g stroke="#bfefff" stroke-width="2.5" fill="none" opacity=".8"><animateTransform attributeName="transform" type="translate" values="0 0;-40 0" dur="3s" repeatCount="indefinite"/><path d="M0 132 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><path d="M10 148 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/></g><g><animateTransform attributeName="transform" type="translate" values="-90 0;420 0" dur="26s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="1.6s" repeatCount="indefinite"/><path d="M0 128 h70 l-8 12 h-54z" fill="#fff"/><rect x="12" y="112" width="44" height="16" rx="2" fill="#e8f2fb" stroke="#8aa" stroke-width="1"/><rect x="20" y="96" width="6" height="16" fill="#333"/><rect x="40" y="96" width="6" height="16" fill="#333"/><circle cx="70" cy="128" r="9" fill="none" stroke="#c0283f" stroke-width="3"/></g></g><path d="M0 160 Q120 150 220 162 T400 156 V200 H0z" fill="#6cc070"/>`;
+  if(T==='shop')bg+=`<rect width="400" height="150" fill="#fbe7c6"/>${[0,1,2].map(r=>`<rect x="20" y="${22+r*40}" width="360" height="6" fill="#a8703f"/>${Array.from({length:16},(_,i)=>`<rect x="${26+i*22}" y="${22+r*40-26+(i%3)*3}" width="16" height="${26-(i%3)*3}" rx="2" fill="${['#e8197d','#2a7de1','#1fa45a','#ffc928','#7a4fd6','#f08a00'][(i+r)%6]}"/>`).join('')}`).join('')}<rect y="140" width="400" height="60" fill="#d9b48a"/><rect x="250" y="118" width="150" height="34" rx="4" fill="#8a5a33"/><rect y="138" width="400" height="4" fill="#fff" opacity=".6"/>`;
+  if(T==='street')bg+=sun(350,32,16)+cloud(120,30,.8)+`${[[0,60,90,'#f4a261'],[64,40,110,'#8ecae6'],[108,70,80,'#e76f51'],[182,50,120,'#90be6d'],[236,80,95,'#ffb4c8'],[320,80,105,'#a3b1ff']].map(([x,w,h,c])=>`<rect x="${x}" y="${140-h}" width="${w}" height="${h}" fill="${c}"/>${Array.from({length:Math.floor(h/26)},(_,r)=>`<rect x="${x+8}" y="${140-h+10+r*26}" width="${w-16}" height="12" fill="#fff" opacity=".55"/>`).join('')}`).join('')}<rect y="140" width="400" height="22" fill="#cfd6dc"/><rect y="162" width="400" height="38" fill="#7c858c"/><path d="M0 181 H400" stroke="#fff" stroke-width="3" stroke-dasharray="22 16"/>`;
   if(T==='stage')bg+=`<rect y="0" width="400" height="18" fill="#c0283f"/><path d="M0 0 H70 Q50 90 70 150 H0z" fill="#d6304a"/><path d="M400 0 H330 Q350 90 330 150 H400z" fill="#d6304a"/><ellipse cx="200" cy="150" rx="150" ry="40" fill="#ffe27a" opacity=".25"/><rect y="148" width="400" height="52" fill="#9a6a3e"/><rect y="146" width="400" height="5" fill="#ffd27a"/>`;
   const n=A.length,sz=[64,54,48,44];
   const act=A.map((e,i)=>{const x=(n===1?200:60+i*(280/(n-1))),k=i===1||n===1?sz[0]:sz[1];return`<ellipse cx="${x}" cy="182" rx="${k*.42}" ry="6" fill="#000" opacity=".18"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="${2.2+i*.35}s" begin="${i*.4}s" repeatCount="indefinite"/><text x="${x}" y="176" font-size="${k}" text-anchor="middle" class="emo" filter="url(#${id}f)">${e}</text></g>`}).join('');
@@ -627,7 +682,7 @@ function setMeta(k,t,dir,it){
   const bq=x=>{const [q,...o]=x.split('|');R.optAns=o[0];R.ans=q.includes('___')?q.replace('___',o[0]):o[0];R.qtext=q;return q};
   if(k==='gram')R.key='g:'+bq(t);
   if(t&&t.type==='chk')R.key='r:'+bq(t.s);
-  if(t&&t.type==='q')R.key='q:'+bq(t.s);
+  if(t&&t.type==='q'){if(t.s.startsWith('ORD|')){const ev=t.s.split('|').slice(1);R.key='q:'+t.s.slice(0,60);R.ans=ev.map((e,i)=>(i+1)+'. '+e).join(' — ');R.optAns=null;R.qtext='رتّب أحداث القصة'}else R.key='q:'+bq(t.s)}
 }
 function pool(u){
   const A=[];
@@ -766,6 +821,18 @@ function blankQ(ask,q,opts,ans,extra){
     if(b.dataset.v===ans){R.lock=true;b.classList.add('right');if(has)$('#gq').innerHTML=esc(q).replace('___',`<u>${esc(ans)}</u>`);good(has?q.replace('___',ans):ans);setTimeout(()=>R.lock=false,1600)}
     else{b.classList.remove('wrong');void b.offsetWidth;b.classList.add('wrong');bad()}});
 }
+function orderQ(ev){
+  const order=sh(ev.map((_,i)=>i));let pick=[];
+  shell(`<p class="ask">رتّب أحداث القصة: المس الأحداث من الأول إلى الأخير</p><div class="ordl" id="ol"></div><div class="ordc" id="oc">${order.map(i=>`<button class="oev en" data-i="${i}">${esc(ev[i])}</button>`).join('')}</div><div class="row"><button class="spk pk" id="chk">تحقّق</button><button class="spk alt" id="clr">امسح</button></div>`);
+  const draw=()=>{$('#ol').innerHTML=pick.length?pick.map((i,j)=>`<button class="oev on en" data-j="${j}"><span class="onn">${j+1}</span>${esc(ev[i])}</button>`).join(''):'<p class="ask" style="margin:8px">ماذا حدث أولاً؟</p>';
+    app.querySelectorAll('#oc .oev').forEach(b=>b.classList.toggle('used',pick.includes(+b.dataset.i)));
+    app.querySelectorAll('#ol .oev').forEach(b=>b.onclick=()=>{pick.splice(+b.dataset.j,1);draw()})};
+  app.querySelectorAll('#oc .oev').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!pick.includes(i)){pick.push(i);say(ev[i]);draw()}});
+  $('#clr').onclick=()=>{pick=[];draw()};
+  $('#chk').onclick=()=>{if(pick.length<ev.length){toast(false,'رتّب كل الأحداث أولاً');return}
+    if(pick.every((v,i)=>v===i))good(null);else{bad();const l=$('#ol');l.classList.remove('wrong');void l.offsetWidth;l.classList.add('wrong');if(!R.test)setTimeout(()=>{pick=[];draw()},900)}};
+  draw();
+}
 function lessonRound(t){
   if(t.type==='rule'){
     const r=t.r,heard=new Set();
@@ -785,7 +852,8 @@ function lessonRound(t){
   const [q,...o]=t.s.split('|');
   if(t.type==='chk')return blankQ('تدرّب: '+t.r.t,q,o,o[0]);
   const rd=R.u.reads[t.rx??R.rx];
-  blankQ(rd.who&&o.every(z=>OPTPIC[z])?'من هو؟ اختر الشخصية الصحيحة':'اختر الإجابة الصحيحة من القصة',q,o,o[0],`<details class="peek"><summary>اقرأ القصة مرة أخرى</summary><p class="en">${esc(rd.text)}</p></details>`);
+  if(t.s.startsWith('ORD|'))return orderQ(t.s.split('|').slice(1));
+  blankQ(o.every(z=>OPTPIC[z])?(rd.ask||'من هو؟ اختر الشخصية الصحيحة'):'اختر الإجابة الصحيحة من القصة',q,o,o[0],`<details class="peek"><summary>اقرأ القصة مرة أخرى</summary><p class="en">${esc(rd.text)}</p></details>`);
 }
 const ALLW={};U.forEach(u=>u.W.forEach(w=>{if(!/\s/.test(w.en))ALLW[w.en.toLowerCase()]=w.ar}));
 function lookup(w){
@@ -819,24 +887,30 @@ function wordCard(raw){
   setTimeout(()=>say(w,1),250);
 }
 function readView(u,x){
-  const rd=u.reads[x],S=rd.text.match(/[^.!?]+[.!?]+["”]?\s*/g).map(s=>s.trim());
+  const rd=u.reads[x],splitS=t=>t.match(/[^.!?]+[.!?]+["”]?\s*/g).map(s=>s.trim()),L=[];
+  const hl=new Set(rd.hl||[]);
+  const words=t=>t.split(/\s+/).map((w,j)=>`<span class="wd${hl.has(w.toLowerCase().replace(/[^a-z]/g,''))?' adv':''}" data-j="${j}">${esc(w)}</span>`).join(' ');
+  const line=(t,cls,who)=>{const i=L.length;L.push({t,who});return `<p class="sn ${cls||''}" data-i="${i}"><button class="sp" data-i="${i}" aria-label="اسمع">${ICON.play}</button>${who?`<b class="who">${esc(WHOAR[who]||who)}</b>`:''}${words(t)}</p>`};
+  const body=rd.parts?`<div class="parts k-${rd.kind}">${rd.parts.map(p=>`<section class="part">${p.n?`<span class="pn">${p.n}</span>`:''}<div class="pimg">${scene(p.s,p.a)}</div>${p.by?`<div class="pby"><span class="av">${p.av||''}</span><b class="en">${esc(p.by)}</b><small>نشر في المدوّنة</small></div>`:''}${p.h?`<h3 class="ph en">${esc(p.h)}</h3>`:''}<div class="pbody">${p.lines.map(l=>typeof l==='string'?splitS(l).map(z=>line(z,'cap')).join(''):l.who?line(l.t,'bub',l.who):line(l.sh,'shd')).join('')}</div></section>`).join('')}</div>`
+    :`<div class="story">${splitS(rd.text).map(z=>line(z)).join('')}</div>`;
+  const S=L.map(l=>l.t);
   let stop=true,heroI=-1;
   app.innerHTML=`<div class="wrap"><div class="sub"><button class="back" aria-label="رجوع">${ICON.back}</button><div><h2>درس القراءة</h2><small style="color:var(--soft)">${u.ar} · ${u.reads.length>1?`النص ${x+1} من ${u.reads.length}`:'قراءة وفهم'}</small></div></div>
   <div class="play"><div class="hero in" id="hero">${scene(rd.s,rd.a)}</div><div class="big en" style="margin-bottom:0">${esc(rd.t)}</div><div class="ar">${esc(rd.ar)}</div>
   <div class="row"><button class="spk" id="all">${ICON.spk} اقرأ لي القصة</button><button class="spk alt" id="stop">توقّف</button></div>
   <div class="speed" role="group" aria-label="سرعة القراءة"><span>سرعة الصوت:</span>${SPEEDS.map((s,i)=>`<button data-s="${i}" class="${i===SPD?'on':''}">${s.n}</button>`).join('')}</div>
   <div class="gloss" id="gl">المس أي كلمة لترى صورتها ومعناها وتسمعها</div>
-  <div class="story">${S.map((s,i)=>`<p class="sn" data-i="${i}"><button class="sp" data-i="${i}" aria-label="اسمع الجملة">${ICON.play}</button>${s.split(/\s+/).map((w,j)=>`<span class="wd" data-j="${j}">${esc(w)}</span>`).join(' ')}</p>`).join('')}</div>
+  ${rd.hl?'<p class="ask">الكلمات الملوّنة ظروف تصف كيف نفعل الشيء (‎-ly)</p>':''}${body}
   <p class="ask">بعد أن تقرأ القصة وتفهمها، أجب عن الأسئلة لتجمع النجوم</p>
   <button class="spk pk" id="qs">أجب عن الأسئلة ${starRow(st(u.id,'read'+x))}</button></div></div>`;
   const hero=$('#hero');
   const setHero=i=>{if(!rd.pics||!rd.pics[i]||heroI===i)return;heroI=i;const p=rd.pics[i];hero.classList.remove('swap');void hero.offsetWidth;hero.innerHTML=scene(p[0],p[1]);hero.classList.add('swap')};
   const mark=i=>{app.querySelectorAll('.sn').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));app.querySelectorAll('.wd.now').forEach(w=>w.classList.remove('now'));if(i>=0)setHero(i)};
-  const sayCb=(i,cb)=>{const t=S[i];try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang='en-US';if(voice)m.voice=voice;m.rate=SPEEDS[SPD].r*.92;
+  const sayCb=(i,cb)=>{const t=S[i];try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang='en-US';if(voice)m.voice=voice;m.rate=SPEEDS[SPD].r*.92;m.pitch=PITCH[L[i].who]||1.05;
       const starts=[];let p=0;t.split(/\s+/).forEach(w=>{const k=t.indexOf(w,p);starts.push(k);p=k+w.length});
       m.onboundary=e=>{if(e.name&&e.name!=='word')return;let j=0;while(j+1<starts.length&&starts[j+1]<=e.charIndex)j++;const ws=app.querySelectorAll(`.sn[data-i="${i}"] .wd`);ws.forEach((w,k)=>w.classList.toggle('now',k===j))};
       let done=false;const f=()=>{if(!done){done=true;cb&&cb()}};m.onend=f;setTimeout(f,Math.max(3500,t.length*190/SPEEDS[SPD].r*.5));speechSynthesis.speak(m)}catch(e){cb&&setTimeout(cb,2000)}};
-  const run=i=>{if(stop||i>=S.length){stop=true;mark(-1);return}mark(i);app.querySelector(`.sn[data-i="${i}"]`).scrollIntoView({block:'nearest',behavior:'smooth'});sayCb(i,()=>setTimeout(()=>run(i+1),900))};
+  const run=i=>{if(stop||i>=S.length){stop=true;mark(-1);return}mark(i);app.querySelector(`.sn[data-i="${i}"]`).scrollIntoView({block:rd.parts?'center':'nearest',behavior:'smooth'});sayCb(i,()=>setTimeout(()=>run(i+1),900))};
   $('#all').onclick=()=>{stop=false;run(0)};
   $('#stop').onclick=()=>{stop=true;mark(-1);try{speechSynthesis.cancel()}catch(e){}};
   app.querySelectorAll('.speed button').forEach(b=>b.onclick=()=>{SPD=+b.dataset.s;try{localStorage.setItem('tg1-speed',SPD)}catch(e){}app.querySelectorAll('.speed button').forEach(c=>c.classList.toggle('on',c===b));say('This is my reading speed.')});
