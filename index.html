@@ -64,7 +64,7 @@ header.top p{margin:4px 0 0;opacity:.9}
 .opt{background:var(--bg);border:3px solid var(--line);border-radius:20px;padding:12px 8px;min-height:72px;font-size:21px;font-weight:600;box-shadow:0 4px 0 var(--line);line-height:1.2}
 .opt .e{font-size:44px;display:block;line-height:1.15}
 .opt.right{border-color:var(--ok);background:#1fa45a22}.opt.wrong{border-color:var(--bad);background:#e0453a1f;animation:shake .35s}
-.opts.one{grid-template-columns:minmax(0,1fr)}
+.opts.one{grid-template-columns:minmax(0,1fr)}.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}.opts.three .opt{font-size:17px}
 @keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 .slots,.tiles,.line{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;direction:ltr;margin:14px 0}
 .slot{width:46px;height:56px;border-radius:12px;border:3px dashed var(--line);display:grid;place-items:center;font-size:28px;font-weight:800}
@@ -113,6 +113,37 @@ mark{background:#ffc92866;color:inherit;border-radius:6px;padding:0 4px;font-wei
 .score{width:150px;height:150px;border-radius:50%;margin:6px auto 10px;display:grid;place-items:center;background:conic-gradient(var(--teal) calc(var(--p)*1%),var(--line) 0)}.score span{width:118px;height:118px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:38px;font-weight:800}
 .mist{display:grid;gap:8px;text-align:start}.mist div{background:var(--bg);border-radius:14px;padding:10px 14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;border-inline-start:5px solid var(--bad)}.mist b{color:var(--ok)}
 .game[data-g=test]{background:linear-gradient(135deg,light-dark(#fff3cf,#3a3010),var(--card));border:2px solid #ffc928}
+#wc{position:fixed;inset:0;background:#0006;display:none;align-items:flex-end;justify-content:center;z-index:50;padding:12px}#wc.show{display:flex}
+.wcb{position:relative;background:var(--card);border-radius:28px;width:min(100%,440px);padding:20px 18px 18px;text-align:center;box-shadow:0 -6px 30px #0003;animation:rise .35s ease-out}
+@keyframes rise{from{transform:translateY(60px);opacity:0}}
+.wcx{position:absolute;top:10px;inset-inline-end:12px;width:44px;height:44px;border-radius:50%;background:var(--bg);font-size:28px;line-height:1}
+.wcs{height:150px;display:grid;place-items:center;background:radial-gradient(circle at 50% 70%,#ffc92855,transparent 65%);border-radius:22px;margin-bottom:8px;overflow:hidden}
+.wce{font-family:var(--emo);font-size:96px;line-height:1;display:inline-block}
+.wcw{font-size:38px;font-weight:800;line-height:1.1}.wca{font-size:26px;font-weight:800;margin:6px 0}.wcb2{color:var(--soft);font-size:17px}
+.wct{display:inline-block;border-radius:999px;padding:2px 14px;font-weight:800;font-size:15px;color:#fff;margin-top:4px}.t-n{background:var(--teal)}.t-v{background:var(--pink)}.t-a{background:#7a4fd6}.t-x{background:#5c7a75}
+.m-pop{animation:pop .6s cubic-bezier(.3,1.6,.5,1),fl 2.4s 0.6s ease-in-out infinite}
+@keyframes pop{from{transform:scale(0)}}@keyframes fl{50%{transform:translateY(-8px)}}
+.m-up{animation:up 1.6s ease-in-out infinite}@keyframes up{0%{transform:translateY(40px)}60%,100%{transform:translateY(-30px)}}
+.m-jump{animation:jmp .9s ease-in-out infinite}@keyframes jmp{0%,100%{transform:translateY(20px) scaleY(.85)}50%{transform:translateY(-30px) scaleY(1.05)}}
+.m-shake{animation:shk .5s ease-in-out infinite}@keyframes shk{25%{transform:rotate(-12deg) scale(1.05)}75%{transform:rotate(12deg) scale(1.05)}}
+.m-beat{animation:bt .8s ease-in-out infinite}@keyframes bt{30%{transform:scale(1.25)}60%{transform:scale(.95)}}
+.m-pulse{animation:pl 1.3s ease-in-out infinite}@keyframes pl{50%{transform:scale(1.15);filter:drop-shadow(0 0 14px #ffc928)}}
+.m-sail{animation:sl 3s ease-in-out infinite}@keyframes sl{0%{transform:translateX(-90px) rotate(-4deg)}50%{transform:translateX(0) rotate(4deg)}100%{transform:translateX(90px) rotate(-4deg)}}
+.m-slide{animation:sld 2s ease-in-out infinite alternate}@keyframes sld{from{transform:translateX(-50px)}to{transform:translateX(50px)}}
+.m-walk{animation:wk 2.4s linear infinite}@keyframes wk{0%{transform:translateX(90px)}25%{transform:translateX(45px) translateY(-6px)}50%{transform:translateX(0)}75%{transform:translateX(-45px) translateY(-6px)}100%{transform:translateX(-90px)}}
+.m-write{animation:wr 1s ease-in-out infinite}@keyframes wr{25%{transform:translate(-14px,4px) rotate(-8deg)}75%{transform:translate(14px,-2px) rotate(6deg)}}
+.m-hammer{animation:hm .7s ease-in-out infinite;transform-origin:70% 90%}@keyframes hm{50%{transform:rotate(-25deg)}}
+.m-float{animation:flt 2.2s ease-in-out infinite}@keyframes flt{50%{transform:translateY(-18px);opacity:.75}}
+.m-spin{animation:spn 1.8s linear infinite}@keyframes spn{to{transform:rotateY(360deg)}}
+.m-grow{animation:grw 1.6s ease-in-out infinite alternate}@keyframes grw{from{transform:scale(.55)}to{transform:scale(1.15)}}
+.m-shrink{animation:shr 1.6s ease-in-out infinite alternate}@keyframes shr{to{transform:scale(.55)}}
+.m-clap{animation:clp .45s ease-in-out infinite}@keyframes clp{50%{transform:scaleX(.8) scaleY(1.08)}}
+.m-kick{animation:kck .9s ease-in-out infinite}@keyframes kck{0%,100%{transform:translateX(-40px) rotate(0)}50%{transform:translateX(40px) rotate(220deg)}}
+.m-fall{animation:fal 1.4s ease-in infinite}@keyframes fal{0%{transform:translateY(-40px) rotate(0)}80%,100%{transform:translateY(25px) rotate(80deg)}}
+.speed{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin-top:12px;color:var(--soft);font-size:15px}
+.speed button{border:2px solid var(--line);border-radius:999px;padding:4px 14px;min-height:40px;background:var(--bg);font-weight:600}.speed button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.wd.now{background:var(--pink);color:#fff}
+.hero.swap{animation:swp .6s ease-out}@keyframes swp{from{opacity:.2;transform:scale(.97)}}
 .note{color:var(--soft);font-size:14px;text-align:center;margin-top:22px}
 @media(max-width:600px){.opt .e{font-size:38px}.slot{width:38px;height:50px;font-size:24px}.tile{height:52px;font-size:23px}.mascot{width:64px;height:64px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -395,7 +426,49 @@ g:[['beach','🧳 🏝️ 👋']]
 const USCN={w:['day','🏫 🎒 🎉'],'1':['party','👴 👨‍👩‍👧 👵'],'2':['room','🧹 🪣 🛏️'],'3':['field','⚽ 🧒 📖'],'4':['room','🎮 🎹 📷'],'5':['forest','⛺ 🎒 🦋'],'6':['room','🩹 🧸 💊'],'7':['savanna','🦒 🐘 🦁'],'8':['storm','☂️ 🌈 ⛄'],g:['beach','🏖️ 🧳 👋']};
 Object.assign(DICT,{last:'الماضي / الأخير',week:'أسبوع',had:'كان لديه',there:'هناك',were:'كانوا',balloons:'بالونات',everywhere:'في كل مكان',music:'موسيقى',loud:'عالٍ',friend:'صديق',because:'لأن',prize:'جائزة',painting:'لوحة',ate:'أكل',games:'ألعاب',fantastic:'رائع',favorite:'مفضّل',photo:'صورة',wedding:'حفل زفاف',whole:'كامل',sitting:'جالس',middle:'المنتصف',holding:'يحمل',everyone:'الجميع',smiling:'يبتسم',look:'ينظر',often:'غالباً / كثيراً',many:'كثير',homes:'بيوت',helps:'يساعد',house:'بيت',dad:'أبي / الأب',usually:'عادةً',cooks:'يطبخ',dinner:'العشاء',sets:'يجهّز',table:'طاولة',brother:'أخ',clears:'ينظّف / يرفع',fridays:'أيام الجمعة',cleans:'ينظّف',sweep:'يكنس',floors:'أرضيات',wash:'يغسل',windows:'نوافذ',sit:'يجلس',tea:'شاي',helping:'المساعدة',habit:'عادة',class:'فصل',put:'يضع / قدّم',play:'مسرحية / يلعب',story:'قصة',about:'عن',boy:'ولد',tree:'شجرة',stage:'خشبة المسرح',move:'يتحرّك',end:'النهاية',everyone:'الجميع',excellent:'ممتاز',work:'عمل',welcome:'مرحباً بك',blog:'مدوّنة',love:'أحب',making:'صنع',models:'مجسّمات',month:'شهر',made:'صنع',model:'مجسّم',plane:'طائرة',worked:'عمل',two:'اثنان',weeks:'أسابيع',likes:'يحب',taking:'التقاط',photos:'صور',hobbies:'هوايات',write:'اكتب',me:'لي / أنا',want:'تريد',outdoor:'في الهواء الطلق',trip:'رحلة',here:'هنا',some:'بعض',tips:'نصائح',decide:'قرّر',or:'أو',"don't":'لا',forget:'تنسى',bring:'تحضر',hat:'قبعة',always:'دائماً',walk:'تمشي',never:'أبداً',into:'إلى داخل',alone:'وحدك',try:'حاول',before:'قبل',dark:'الظلام',have:'استمتع / لديك',stay:'ابقَ',small:'صغير',accidents:'حوادث',happen:'تحدث',home:'البيت',if:'إذا',wash:'اغسل',leg:'ساق',some:'بعض',something:'شيء ما',must:'يجب',tell:'تخبر',wild:'برّي',amazing:'مدهش',world:'العالم',eats:'يأكل',trees:'أشجار',cheetah:'فهد',runs:'يجري',any:'أي',live:'يعيش',more:'أكثر',years:'سنوات',lives:'يعيش',elephants:'فيلة',four:'أربعة',seasons:'فصول',flowers:'زهور',grow:'تنمو',change:'تتغيّر',color:'لون',winter:'الشتاء',countries:'بلدان',snows:'تثلج',best:'أكثر شيء',which:'أي / الذي',do:'فعل مساعد',like:'تحب',dana:'دانة (اسم)',maha:'مها (اسم)',salem:'سالم (اسم)',lama:'لمى (اسم)',majed:'ماجد (اسم)',"cousin's":'الخاص بابن العم',"maha's":'الخاص بمها',what:'ماذا / ما',your:'لك / خاصتك','grown-up':'شخص كبير',finish:'تُنهي',cut:'جرح',band:'شريط',aid:'مساعدة (band aid: لاصق جروح)',down:'أسفل (sit down: اجلس)',tallest:'الأطول',polar:'قطبي',took:'أخذ / استغرق',of:'من','100':'مئة',than:'من (للمقارنة)'});
 
-U.forEach(u=>{u.rules=RULES[u.id];u.reads=[READ[u.id],READ2[u.id]].filter(Boolean);u.reads.forEach((r,i)=>{const c=RSCN[u.id][i];r.s=c[0];r.a=c[1]});u.sc=USCN[u.id];});
+const READ3={'3':{t:'Mark Twain',ar:'مارك توين — درس الكتاب صفحة ٤٤',who:true,
+text:'Mark Twain was a famous American writer. He was born in 1835 in Missouri. His home was near a big river, the Mississippi. When he was young, he dreamed of working on a riverboat. Later, he worked on a boat and for a newspaper. He lived in many places in America. People loved his funny stories. Two of his famous characters are Tom Sawyer and Huck Finn. Tom had lots of ideas, but school was not his favorite place. He liked to climb trees and play tricks. Huck was Tom\'s best friend. He had very little money, but he was not afraid of anything. Mark Twain wanted to make people laugh. Do you like funny stories?',
+pics:[['room','📚 ✍️ 🌟'],['day','👶 🏡 🌳'],['river','🏡 🌳 🌾'],['river','💭 👦 ⛵'],['river','📰 ✍️ ⛵'],['day','🗺️ 🏙️ 🏡'],['room','😂 📖 😄'],['day','🧒 📚 🎣'],['day','🧒 💡 🏫'],['forest','🧗 🌳 😜'],['day','🧒 🤝 🎣'],['river','🎣 🦸 🛶'],['party','😂 ✍️ 😄'],['room','🤔 📚 😊']],
+q:['He was born in 1835.|Mark Twain|Tom Sawyer|Huck Finn','School was not his favorite place.|Tom Sawyer|Huck Finn|Mark Twain','He had very little money.|Huck Finn|Tom Sawyer|Mark Twain','He worked for a newspaper.|Mark Twain|Tom Sawyer|Huck Finn','He liked to climb trees.|Tom Sawyer|Mark Twain|Huck Finn','He wanted to make people laugh.|Mark Twain|Huck Finn|Tom Sawyer','Where was Mark Twain\'s home?|near a big river|in the desert|on an island']}};
+const OPTPIC={'Mark Twain':'✍️','Tom Sawyer':'🧒','Huck Finn':'🎣'};
+/* word pictures: e=picture, t=n(noun) v(verb) a(adjective) x(other), m=motion, b=base verb */
+const VIS={
+writer:{e:'✍️',t:'n',m:'write',ar:'كاتب'},famous:{e:'🌟',t:'a',m:'pulse',ar:'مشهور'},american:{e:'🇺🇸',t:'a',m:'pop',ar:'أمريكي'},
+born:{e:'👶',t:'v',m:'pop',ar:'وُلِد',b:'be born'},home:{e:'🏡',t:'n',m:'pop',ar:'بيت'},near:{e:'📍',t:'x',m:'pulse',ar:'قريب من'},
+big:{e:'🐘',t:'a',m:'grow',ar:'كبير'},river:{e:'🏞️',t:'n',m:'slide',ar:'نهر'},young:{e:'👦',t:'a',m:'pop',ar:'صغير السن'},
+dream:{e:'💭',t:'v',m:'float',ar:'يحلم'},dreamed:{e:'💭',t:'v',m:'float',ar:'حلم',b:'dream'},work:{e:'👷',t:'v',m:'hammer',ar:'يعمل'},working:{e:'👷',t:'v',m:'hammer',ar:'العمل',b:'work'},worked:{e:'👷',t:'v',m:'hammer',ar:'عمل',b:'work'},
+riverboat:{e:'🚢',t:'n',m:'sail',ar:'قارب نهري'},boat:{e:'⛵',t:'n',m:'sail',ar:'قارب'},newspaper:{e:'📰',t:'n',m:'spin',ar:'جريدة'},
+live:{e:'🏡',t:'v',m:'pop',ar:'يعيش / يسكن'},lived:{e:'🏡',t:'v',m:'pop',ar:'عاش / سكن',b:'live'},places:{e:'🗺️',t:'n',m:'pop',ar:'أماكن'},america:{e:'🇺🇸',t:'n',m:'pop',ar:'أمريكا'},
+people:{e:'👨‍👩‍👧‍👦',t:'n',m:'pop',ar:'الناس'},love:{e:'❤️',t:'v',m:'beat',ar:'يحب'},loved:{e:'❤️',t:'v',m:'beat',ar:'أحبّ',b:'love'},loves:{e:'❤️',t:'v',m:'beat',ar:'يحب',b:'love'},
+funny:{e:'😂',t:'a',m:'shake',ar:'مضحك'},stories:{e:'📚',t:'n',m:'pop',ar:'قصص'},story:{e:'📖',t:'n',m:'pop',ar:'قصة'},characters:{e:'🎭',t:'n',m:'pop',ar:'شخصيات'},
+ideas:{e:'💡',t:'n',m:'pulse',ar:'أفكار'},school:{e:'🏫',t:'n',m:'pop',ar:'مدرسة'},favorite:{e:'⭐',t:'a',m:'pulse',ar:'مفضّل'},place:{e:'📍',t:'n',m:'pop',ar:'مكان'},
+like:{e:'👍',t:'v',m:'pop',ar:'يحب'},liked:{e:'👍',t:'v',m:'pop',ar:'أحبّ',b:'like'},likes:{e:'👍',t:'v',m:'pop',ar:'يحب',b:'like'},
+climb:{e:'🧗',t:'v',m:'up',ar:'يتسلّق'},climbed:{e:'🧗',t:'v',m:'up',ar:'تسلّق',b:'climb'},trees:{e:'🌳',t:'n',m:'grow',ar:'أشجار'},tree:{e:'🌳',t:'n',m:'grow',ar:'شجرة'},
+play:{e:'🤸',t:'v',m:'jump',ar:'يلعب'},played:{e:'🤸',t:'v',m:'jump',ar:'لعب',b:'play'},tricks:{e:'🃏',t:'n',m:'spin',ar:'مقالب'},
+best:{e:'🥇',t:'a',m:'pulse',ar:'الأفضل'},friend:{e:'🤝',t:'n',m:'pop',ar:'صديق'},friends:{e:'🤝',t:'n',m:'pop',ar:'أصدقاء'},little:{e:'🤏',t:'a',m:'shrink',ar:'قليل'},
+money:{e:'💰',t:'n',m:'pop',ar:'مال'},afraid:{e:'😨',t:'a',m:'shake',ar:'خائف'},want:{e:'🙋',t:'v',m:'pop',ar:'يريد'},wanted:{e:'🙋',t:'v',m:'pop',ar:'أراد',b:'want'},
+make:{e:'🛠️',t:'v',m:'hammer',ar:'يجعل / يصنع'},made:{e:'🛠️',t:'v',m:'hammer',ar:'صنع',b:'make'},makes:{e:'🎂',t:'v',m:'hammer',ar:'يصنع',b:'make'},laugh:{e:'😂',t:'v',m:'shake',ar:'يضحك'},laughed:{e:'😂',t:'v',m:'shake',ar:'ضحك',b:'laugh'},
+jumped:{e:'🤸',t:'v',m:'jump',ar:'قفز',b:'jump'},jumps:{e:'🦘',t:'v',m:'jump',ar:'يقفز',b:'jump'},kicked:{e:'⚽',t:'v',m:'kick',ar:'ركل',b:'kick'},scored:{e:'🥅',t:'v',m:'kick',ar:'سجّل',b:'score'},
+shouted:{e:'📢',t:'v',m:'shake',ar:'صرخ',b:'shout'},clapped:{e:'👏',t:'v',m:'clap',ar:'صفّق',b:'clap'},carried:{e:'📦',t:'v',m:'up',ar:'حمل',b:'carry'},
+went:{e:'🚶',t:'v',m:'walk',ar:'ذهب',b:'go'},go:{e:'🚶',t:'v',m:'walk',ar:'يذهب'},saw:{e:'👀',t:'v',m:'pulse',ar:'رأى',b:'see'},see:{e:'👀',t:'v',m:'pulse',ar:'يرى'},bought:{e:'🛍️',t:'v',m:'pop',ar:'اشترى',b:'buy'},
+watched:{e:'📺',t:'v',m:'pulse',ar:'شاهد',b:'watch'},fell:{e:'💥',t:'v',m:'fall',ar:'سقط',b:'fall'},running:{e:'🏃',t:'v',m:'walk',ar:'يجري',b:'run'},runs:{e:'🐆',t:'v',m:'walk',ar:'يجري',b:'run'},run:{e:'🏃',t:'v',m:'walk',ar:'يجري'},
+eats:{e:'🍃',t:'v',m:'pop',ar:'يأكل',b:'eat'},ate:{e:'🍰',t:'v',m:'pop',ar:'أكل',b:'eat'},cooks:{e:'🍳',t:'v',m:'shake',ar:'يطبخ',b:'cook'},sweep:{e:'🧹',t:'v',m:'slide',ar:'يكنس'},sweeping:{e:'🧹',t:'v',m:'slide',ar:'يكنس',b:'sweep'},
+wash:{e:'🫧',t:'v',m:'float',ar:'يغسل'},sit:{e:'🪑',t:'v',m:'pop',ar:'يجلس'},visits:{e:'🚗',t:'v',m:'walk',ar:'يزور',b:'visit'},visit:{e:'🚗',t:'v',m:'walk',ar:'يزور'},talks:{e:'🗣️',t:'v',m:'shake',ar:'يتكلّم',b:'talk'},
+feeds:{e:'🐔',t:'v',m:'pop',ar:'يُطعم',b:'feed'},read:{e:'📖',t:'v',m:'pulse',ar:'يقرأ'},waited:{e:'⏳',t:'v',m:'spin',ar:'انتظر',b:'wait'},took:{e:'📷',t:'v',m:'pop',ar:'أخذ / التقط',b:'take'},
+stayed:{e:'🏠',t:'v',m:'pop',ar:'بقي',b:'stay'},won:{e:'🏆',t:'v',m:'jump',ar:'فاز',b:'win'},helping:{e:'🤝',t:'v',m:'pop',ar:'يساعد',b:'help'},moves:{e:'🐢',t:'v',m:'walk',ar:'يتحرّك',b:'move'},
+grow:{e:'🌱',t:'v',m:'grow',ar:'ينمو'},change:{e:'🍁',t:'v',m:'spin',ar:'يتغيّر'},forget:{e:'🤔',t:'v',m:'float',ar:'ينسى'},bring:{e:'🎒',t:'v',m:'slide',ar:'يُحضر'},walk:{e:'🚶',t:'v',m:'walk',ar:'يمشي'},
+fun:{e:'🥳',t:'n',m:'jump',ar:'متعة'},teacher:{e:'🧑‍🏫',t:'n',m:'pop',ar:'معلّم'},classroom:{e:'🏫',t:'n',m:'pop',ar:'الفصل'},cake:{e:'🎂',t:'n',m:'pop',ar:'كعكة'},family:{e:'👨‍👩‍👧',t:'n',m:'pop',ar:'عائلة'},
+garden:{e:'🏡',t:'n',m:'pop',ar:'حديقة'},animals:{e:'🐾',t:'n',m:'pop',ar:'حيوانات'},ball:{e:'⚽',t:'n',m:'jump',ar:'كرة'},goal:{e:'🥅',t:'n',m:'pop',ar:'هدف'},field:{e:'🏟️',t:'n',m:'pop',ar:'ملعب'},
+doctor:{e:'🧑‍⚕️',t:'n',m:'pop',ar:'طبيب'},stairs:{e:'🪜',t:'n',m:'up',ar:'درج'},vet:{e:'👩‍⚕️',t:'n',m:'pop',ar:'طبيب بيطري'},sky:{e:'🌌',t:'n',m:'float',ar:'سماء'},flowers:{e:'🌷',t:'n',m:'grow',ar:'زهور'},
+balloons:{e:'🎈',t:'n',m:'float',ar:'بالونات'},music:{e:'🎵',t:'n',m:'shake',ar:'موسيقى'},prize:{e:'🏆',t:'n',m:'pop',ar:'جائزة'},painting:{e:'🖼️',t:'n',m:'pop',ar:'لوحة'},photo:{e:'📷',t:'n',m:'pop',ar:'صورة'},
+plane:{e:'✈️',t:'n',m:'sail',ar:'طائرة'},hat:{e:'👒',t:'n',m:'pop',ar:'قبعة'},water:{e:'💧',t:'n',m:'fall',ar:'ماء'},ice:{e:'🧊',t:'n',m:'pop',ar:'جليد'},leg:{e:'🦵',t:'n',m:'kick',ar:'ساق'},
+happy:{e:'😊',t:'a',m:'jump',ar:'سعيد'},brave:{e:'🦸',t:'a',m:'pulse',ar:'شجاع'},poor:{e:'🪙',t:'a',m:'shrink',ar:'فقير'},old:{e:'👴',t:'a',m:'pop',ar:'كبير السن'},small:{e:'🐭',t:'a',m:'shrink',ar:'صغير'},
+strong:{e:'💪',t:'a',m:'pulse',ar:'قوي'},kind:{e:'💗',t:'a',m:'beat',ar:'لطيف'},hot:{e:'🥵',t:'a',m:'shake',ar:'حار'},cold:{e:'🥶',t:'a',m:'shake',ar:'بارد'},tall:{e:'🦒',t:'a',m:'grow',ar:'طويل'},tallest:{e:'🦒',t:'a',m:'grow',ar:'الأطول'}
+};
+
+Object.assign(DICT,{mark:'مارك (اسم)',twain:'توين (اسم)','1835':'سنة ١٨٣٥',missouri:'ميزوري (ولاية أمريكية)',mississippi:'المسيسيبي (نهر كبير في أمريكا)',later:'لاحقاً / فيما بعد',tom:'توم (اسم)',sawyer:'سوير (اسم عائلة)',huck:'هاك (اسم)',finn:'فِن (اسم عائلة)',not:'ليس / لا',"tom's":'الخاص بتوم',anything:'أي شيء'});
+RSCN['3'].push(['river','✍️ ⛵ 📚']);
+U.forEach(u=>{u.rules=RULES[u.id];u.reads=[READ[u.id],READ2[u.id],READ3[u.id]].filter(Boolean);u.reads.forEach((r,i)=>{const c=RSCN[u.id][i];r.s=c[0];r.a=c[1]});u.sc=USCN[u.id];});
 U.forEach(u=>{u.W=u.words.split('\n').map(l=>{const [en,ar,p]=l.split('|');return{en,ar,p}})});
 
 const ICON={
@@ -447,7 +520,8 @@ const starRow=(n,m=3)=>'<span class="stars">'+Array.from({length:m},(_,i)=>ICON.
 let voice=null;
 const pickVoice=()=>{try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en-US/i.test(x.lang)&&/female|samantha|google/i.test(x.name))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){}};
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
-const say=(t,slow)=>{try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang='en-US';if(voice)m.voice=voice;m.rate=slow?.42:.68;m.pitch=1.05;speechSynthesis.speak(m)}catch(e){}};
+const SPEEDS=[{n:'بطيئة جداً',r:.4},{n:'بطيئة',r:.52},{n:'عادية',r:.68}];let SPD=1;try{const v=localStorage.getItem('tg1-speed');if(v!=null&&SPEEDS[+v])SPD=+v}catch(e){}
+const say=(t,slow)=>{try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang='en-US';if(voice)m.voice=voice;m.rate=slow?Math.max(.32,SPEEDS[SPD].r*.72):SPEEDS[SPD].r;m.pitch=1.05;speechSynthesis.speak(m)}catch(e){}};
 let AC=null;
 const beep=ok=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;(ok?[523,659,784]:[220,180]).forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.type=ok?'triangle':'square';o.frequency.value=f;g.gain.setValueAtTime(.0001,t+i*.09);g.gain.exponentialRampToValueAtTime(ok?.18:.07,t+i*.09+.02);g.gain.exponentialRampToValueAtTime(.0001,t+i*.09+.2);o.connect(g).connect(AC.destination);o.start(t+i*.09);o.stop(t+i*.09+.22)})}catch(e){}};
 const PRAISE=['أحسنت!','ممتاز!','رائع!','بطل!','شاطر!','Great job!','Well done!'];
@@ -462,7 +536,7 @@ function scene(type,actors){
   const id='s'+(scn++),A=actors.split(' ').filter(Boolean),T=type;
   const sky={day:['#7fd0ff','#e6f7ff'],room:['#ffe3c2','#fff3e3'],party:['#ffd6e8','#fff0f6'],stage:['#4a2a6b','#7a4fa0'],field:['#7fd0ff','#e6f7ff'],forest:['#8fd8ff','#eafaf0'],beach:['#6ccaf5','#e4f7ff'],snow:['#bcd9f0','#f2f8ff'],storm:['#7489a3','#b9c7d8'],savanna:['#ffc27a','#fff0d4']}[T]||['#7fd0ff','#e6f7ff'];
   let bg=`<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient><filter id="${id}f"><feDropShadow dx="0" dy="3" stdDeviation="2" flood-opacity=".25"/></filter></defs><rect width="400" height="200" fill="url(#${id})"/>`;
-  const cloud=(x,y,k,c='#fff')=>`<g fill="${c}" opacity=".95"><ellipse cx="${x}" cy="${y}" rx="${26*k}" ry="${12*k}"/><ellipse cx="${x-14*k}" cy="${y+3*k}" rx="${16*k}" ry="${10*k}"/><ellipse cx="${x+10*k}" cy="${y-7*k}" rx="${16*k}" ry="${12*k}"/></g>`;
+  const cloud=(x,y,k,c='#fff')=>`<g fill="${c}" opacity=".95"><animateTransform attributeName="transform" type="translate" values="0 0;${18*k} 0;0 0" dur="${12+k*6}s" repeatCount="indefinite"/><ellipse cx="${x}" cy="${y}" rx="${26*k}" ry="${12*k}"/><ellipse cx="${x-14*k}" cy="${y+3*k}" rx="${16*k}" ry="${10*k}"/><ellipse cx="${x+10*k}" cy="${y-7*k}" rx="${16*k}" ry="${12*k}"/></g>`;
   const sun=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r+10}" fill="#ffe27a" opacity=".35"/><circle cx="${x}" cy="${y}" r="${r}" fill="#ffd23f"/>`;
   const hills=(a,b)=>`<path d="M0 135 Q70 95 150 128 T300 118 T400 122 V200 H0z" fill="${a}"/><path d="M0 158 Q90 132 200 152 T400 148 V200 H0z" fill="${b}"/>`;
   if(T==='day')bg+=sun(345,42,20)+cloud(90,45,1)+cloud(230,30,.8)+hills('#8fd47f','#5cbf5f');
@@ -474,9 +548,10 @@ function scene(type,actors){
   if(T==='savanna')bg+=sun(300,70,30)+`<path d="M0 135 Q100 115 200 130 T400 125 V200 H0z" fill="#e8c26a"/><rect x="62" y="70" width="7" height="70" fill="#7a5230"/><ellipse cx="66" cy="70" rx="48" ry="13" fill="#4f8f3a"/><ellipse cx="80" cy="62" rx="30" ry="9" fill="#5fa548"/><path d="M0 160 Q120 145 220 158 T400 152 V200 H0z" fill="#d9ad4f"/>`;
   if(T==='room'||T==='party'){const wall=T==='room'?'#ffe9cf':'#ffe1ee';bg+=`<rect width="400" height="150" fill="${wall}"/><rect x="34" y="26" width="92" height="74" rx="6" fill="#fff"/><rect x="40" y="32" width="80" height="62" rx="3" fill="#9fdcff"/><circle cx="104" cy="50" r="9" fill="#ffd23f"/><path d="M40 94 Q70 70 120 90 V94z" fill="#7fcf86"/><path d="M80 32 V94 M40 63 H120" stroke="#fff" stroke-width="4"/><rect x="290" y="34" width="70" height="50" rx="4" fill="#fff"/><rect x="296" y="40" width="58" height="38" fill="${T==='room'?'#ffb27a':'#b28cff'}" opacity=".7"/><rect y="148" width="400" height="52" fill="#c98d5a"/>${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${i*55} 148 V200" stroke="#b37a4b" stroke-width="2"/>`).join('')}<rect y="146" width="400" height="5" fill="#fff" opacity=".7"/>`;
     if(T==='party')bg+=`<path d="M0 12 Q100 40 200 12 T400 12" fill="none" stroke="#e8197d" stroke-width="2"/>${[30,80,130,180,230,280,330,380].map((x,i)=>`<path d="M${x-8} ${16+Math.abs(Math.sin(x/64))*14} l8 14 l8 -14z" fill="${['#ffd23f','#2a7de1','#1fa45a','#e8197d'][i%4]}"/>`).join('')}`}
+  if(T==='river')bg+=sun(340,40,20)+cloud(100,40,1)+cloud(250,28,.7)+`<path d="M0 112 Q100 92 200 108 T400 100 V200 H0z" fill="#8fd47f"/><rect y="122" width="400" height="40" fill="#3aa7d8"/><g stroke="#bfefff" stroke-width="2.5" fill="none" opacity=".8"><animateTransform attributeName="transform" type="translate" values="0 0;-40 0" dur="3s" repeatCount="indefinite"/><path d="M0 132 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/><path d="M10 148 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/></g><g><animateTransform attributeName="transform" type="translate" values="-90 0;420 0" dur="26s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="1.6s" repeatCount="indefinite"/><path d="M0 128 h70 l-8 12 h-54z" fill="#fff"/><rect x="12" y="112" width="44" height="16" rx="2" fill="#e8f2fb" stroke="#8aa" stroke-width="1"/><rect x="20" y="96" width="6" height="16" fill="#333"/><rect x="40" y="96" width="6" height="16" fill="#333"/><circle cx="70" cy="128" r="9" fill="none" stroke="#c0283f" stroke-width="3"/></g></g><path d="M0 160 Q120 150 220 162 T400 156 V200 H0z" fill="#6cc070"/>`;
   if(T==='stage')bg+=`<rect y="0" width="400" height="18" fill="#c0283f"/><path d="M0 0 H70 Q50 90 70 150 H0z" fill="#d6304a"/><path d="M400 0 H330 Q350 90 330 150 H400z" fill="#d6304a"/><ellipse cx="200" cy="150" rx="150" ry="40" fill="#ffe27a" opacity=".25"/><rect y="148" width="400" height="52" fill="#9a6a3e"/><rect y="146" width="400" height="5" fill="#ffd27a"/>`;
   const n=A.length,sz=[64,54,48,44];
-  const act=A.map((e,i)=>{const x=(n===1?200:60+i*(280/(n-1))),k=i===1||n===1?sz[0]:sz[1];return`<ellipse cx="${x}" cy="182" rx="${k*.42}" ry="6" fill="#000" opacity=".18"/><text x="${x}" y="176" font-size="${k}" text-anchor="middle" class="emo" filter="url(#${id}f)">${e}</text>`}).join('');
+  const act=A.map((e,i)=>{const x=(n===1?200:60+i*(280/(n-1))),k=i===1||n===1?sz[0]:sz[1];return`<ellipse cx="${x}" cy="182" rx="${k*.42}" ry="6" fill="#000" opacity=".18"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="${2.2+i*.35}s" begin="${i*.4}s" repeatCount="indefinite"/><text x="${x}" y="176" font-size="${k}" text-anchor="middle" class="emo" filter="url(#${id}f)">${e}</text></g>`}).join('');
   return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${bg}${act}</svg>`;
 }
 function readList(u){
@@ -685,7 +760,7 @@ function blankQ(ask,q,opts,ans,extra){
   const has=q.includes('___');
   shell(`${extra||''}<p class="ask">${ask}</p><div class="gq" id="gq">${has?esc(q).replace('___','<u>&nbsp;?&nbsp;</u>'):esc(q)}</div>
   <button class="spk alt" id="sq" style="padding:6px 14px;min-height:40px">${ICON.spk} اسمع السؤال</button>
-  <div class="opts one">${sh(opts).map(x=>`<button class="opt en" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>`);
+  <div class="opts ${opts.every(x=>OPTPIC[x])?'three':'one'}">${sh(opts).map(x=>`<button class="opt en" data-v="${esc(x)}">${OPTPIC[x]?`<span class="e">${OPTPIC[x]}</span>`:''}${esc(x)}</button>`).join('')}</div>`);
   $('#sq').onclick=()=>say(q.replace('___','blank'));
   app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(R.lock)return;
     if(b.dataset.v===ans){R.lock=true;b.classList.add('right');if(has)$('#gq').innerHTML=esc(q).replace('___',`<u>${esc(ans)}</u>`);good(has?q.replace('___',ans):ans);setTimeout(()=>R.lock=false,1600)}
@@ -710,7 +785,7 @@ function lessonRound(t){
   const [q,...o]=t.s.split('|');
   if(t.type==='chk')return blankQ('تدرّب: '+t.r.t,q,o,o[0]);
   const rd=R.u.reads[t.rx??R.rx];
-  blankQ('اختر الإجابة الصحيحة من القصة',q,o,o[0],`<details class="peek"><summary>اقرأ القصة مرة أخرى</summary><p class="en">${esc(rd.text)}</p></details>`);
+  blankQ(rd.who&&o.every(z=>OPTPIC[z])?'من هو؟ اختر الشخصية الصحيحة':'اختر الإجابة الصحيحة من القصة',q,o,o[0],`<details class="peek"><summary>اقرأ القصة مرة أخرى</summary><p class="en">${esc(rd.text)}</p></details>`);
 }
 const ALLW={};U.forEach(u=>u.W.forEach(w=>{if(!/\s/.test(w.en))ALLW[w.en.toLowerCase()]=w.ar}));
 function lookup(w){
@@ -719,25 +794,56 @@ function lookup(w){
   for(const x of c){if(DICT[x])return DICT[x];if(ALLW[x])return ALLW[x]}
   return null;
 }
+const AUTOV={};U.forEach(u=>u.W.forEach(w=>{if(!/\s/.test(w.en))AUTOV[w.en.toLowerCase()]={e:w.p,ar:w.ar,m:'pop'}}));
+const TNAME={n:'اسم',v:'فعل',a:'صفة',x:'كلمة'};
+function vis(raw){
+  const w=raw.toLowerCase().replace(/[^a-z0-9'-]/g,'').replace(/^'+|'+$/g,'').replace(/'s$/,'');
+  const c=[w,w.replace(/s$/,''),w.replace(/es$/,''),w.replace(/ed$/,''),w.replace(/d$/,''),w.replace(/ing$/,''),w.replace(/ing$/,'e'),w.replace(/ied$/,'y')];
+  for(const x of c){if(VIS[x])return Object.assign({},VIS[x],x!==w&&!VIS[x].b&&VIS[x].t==='v'?{b:x}:{})}
+  for(const x of c){if(AUTOV[x])return AUTOV[x]}
+  const ar=lookup(raw);return ar?{ar}:null;
+}
+function wordCard(raw){
+  const w=raw.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g,''),v=vis(w);
+  let o=$('#wc');if(!o){o=document.createElement('div');o.id='wc';document.body.appendChild(o)}
+  o.innerHTML=`<div class="wcb" role="dialog" aria-label="${esc(w)}"><button class="wcx" aria-label="إغلاق">×</button>
+  ${v&&v.e?`<div class="wcs"><span class="wce m-${v.m||'pop'}">${v.e}</span></div>`:''}
+  <div class="wcw en">${esc(w)}</div>${v&&v.t?`<span class="wct t-${v.t}">${TNAME[v.t]}</span>`:''}
+  ${v&&v.ar?`<div class="wca">${esc(v.ar)}</div>`:'<div class="wca" style="color:var(--soft)">استمع لنطقها</div>'}
+  ${v&&v.b?`<div class="wcb2">أصل الفعل: <b class="en">${esc(v.b)}</b></div>`:''}
+  <div class="row"><button class="spk" id="wcs1">${ICON.spk} اسمع</button><button class="spk alt" id="wcs2">ببطء</button></div></div>`;
+  o.classList.add('show');
+  const close=()=>o.classList.remove('show');
+  o.onclick=e=>{if(e.target===o)close()};o.querySelector('.wcx').onclick=close;
+  $('#wcs1').onclick=()=>say(w);$('#wcs2').onclick=()=>say(w,1);
+  setTimeout(()=>say(w,1),250);
+}
 function readView(u,x){
   const rd=u.reads[x],S=rd.text.match(/[^.!?]+[.!?]+["”]?\s*/g).map(s=>s.trim());
-  let stop=true;
+  let stop=true,heroI=-1;
   app.innerHTML=`<div class="wrap"><div class="sub"><button class="back" aria-label="رجوع">${ICON.back}</button><div><h2>درس القراءة</h2><small style="color:var(--soft)">${u.ar} · ${u.reads.length>1?`النص ${x+1} من ${u.reads.length}`:'قراءة وفهم'}</small></div></div>
-  <div class="play"><div class="hero in">${scene(rd.s,rd.a)}</div><div class="big en" style="margin-bottom:0">${esc(rd.t)}</div><div class="ar">${esc(rd.ar)}</div>
+  <div class="play"><div class="hero in" id="hero">${scene(rd.s,rd.a)}</div><div class="big en" style="margin-bottom:0">${esc(rd.t)}</div><div class="ar">${esc(rd.ar)}</div>
   <div class="row"><button class="spk" id="all">${ICON.spk} اقرأ لي القصة</button><button class="spk alt" id="stop">توقّف</button></div>
-  <div class="gloss" id="gl">المس أي كلمة لتسمعها وتعرف معناها</div>
-  <div class="story">${S.map((s,i)=>`<p class="sn" data-i="${i}"><button class="sp" data-i="${i}" aria-label="اسمع الجملة">${ICON.play}</button>${s.split(/\s+/).map(w=>`<span class="wd">${esc(w)}</span>`).join(' ')}</p>`).join('')}</div>
+  <div class="speed" role="group" aria-label="سرعة القراءة"><span>سرعة الصوت:</span>${SPEEDS.map((s,i)=>`<button data-s="${i}" class="${i===SPD?'on':''}">${s.n}</button>`).join('')}</div>
+  <div class="gloss" id="gl">المس أي كلمة لترى صورتها ومعناها وتسمعها</div>
+  <div class="story">${S.map((s,i)=>`<p class="sn" data-i="${i}"><button class="sp" data-i="${i}" aria-label="اسمع الجملة">${ICON.play}</button>${s.split(/\s+/).map((w,j)=>`<span class="wd" data-j="${j}">${esc(w)}</span>`).join(' ')}</p>`).join('')}</div>
   <p class="ask">بعد أن تقرأ القصة وتفهمها، أجب عن الأسئلة لتجمع النجوم</p>
   <button class="spk pk" id="qs">أجب عن الأسئلة ${starRow(st(u.id,'read'+x))}</button></div></div>`;
-  const mark=i=>app.querySelectorAll('.sn').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));
-  const sayCb=(t,cb)=>{try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang='en-US';if(voice)m.voice=voice;m.rate=.62;let done=false;const f=()=>{if(!done){done=true;cb&&cb()}};m.onend=f;setTimeout(f,Math.max(2500,t.length*120));speechSynthesis.speak(m)}catch(e){cb&&setTimeout(cb,1500)}};
-  const run=i=>{if(stop||i>=S.length){stop=true;mark(-1);return}mark(i);app.querySelector(`.sn[data-i="${i}"]`).scrollIntoView({block:'nearest',behavior:'smooth'});sayCb(S[i],()=>setTimeout(()=>run(i+1),350))};
+  const hero=$('#hero');
+  const setHero=i=>{if(!rd.pics||!rd.pics[i]||heroI===i)return;heroI=i;const p=rd.pics[i];hero.classList.remove('swap');void hero.offsetWidth;hero.innerHTML=scene(p[0],p[1]);hero.classList.add('swap')};
+  const mark=i=>{app.querySelectorAll('.sn').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));app.querySelectorAll('.wd.now').forEach(w=>w.classList.remove('now'));if(i>=0)setHero(i)};
+  const sayCb=(i,cb)=>{const t=S[i];try{speechSynthesis.cancel();const m=new SpeechSynthesisUtterance(t);m.lang='en-US';if(voice)m.voice=voice;m.rate=SPEEDS[SPD].r*.92;
+      const starts=[];let p=0;t.split(/\s+/).forEach(w=>{const k=t.indexOf(w,p);starts.push(k);p=k+w.length});
+      m.onboundary=e=>{if(e.name&&e.name!=='word')return;let j=0;while(j+1<starts.length&&starts[j+1]<=e.charIndex)j++;const ws=app.querySelectorAll(`.sn[data-i="${i}"] .wd`);ws.forEach((w,k)=>w.classList.toggle('now',k===j))};
+      let done=false;const f=()=>{if(!done){done=true;cb&&cb()}};m.onend=f;setTimeout(f,Math.max(3500,t.length*190/SPEEDS[SPD].r*.5));speechSynthesis.speak(m)}catch(e){cb&&setTimeout(cb,2000)}};
+  const run=i=>{if(stop||i>=S.length){stop=true;mark(-1);return}mark(i);app.querySelector(`.sn[data-i="${i}"]`).scrollIntoView({block:'nearest',behavior:'smooth'});sayCb(i,()=>setTimeout(()=>run(i+1),900))};
   $('#all').onclick=()=>{stop=false;run(0)};
   $('#stop').onclick=()=>{stop=true;mark(-1);try{speechSynthesis.cancel()}catch(e){}};
-  app.querySelectorAll('.sp').forEach(b=>b.onclick=()=>{stop=true;const i=+b.dataset.i;mark(i);say(S[i])});
-  app.querySelectorAll('.wd').forEach(s=>s.onclick=()=>{stop=true;const w=s.textContent.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g,'');const m=lookup(w);
-    app.querySelectorAll('.wd.sel').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');
-    $('#gl').innerHTML=`<b class="en">${esc(w)}</b>${m?` — <span>${esc(m)}</span>`:''}`;$('#gl').classList.add('has');say(w,1)});
+  app.querySelectorAll('.speed button').forEach(b=>b.onclick=()=>{SPD=+b.dataset.s;try{localStorage.setItem('tg1-speed',SPD)}catch(e){}app.querySelectorAll('.speed button').forEach(c=>c.classList.toggle('on',c===b));say('This is my reading speed.')});
+  app.querySelectorAll('.sp').forEach(b=>b.onclick=()=>{stop=true;const i=+b.dataset.i;mark(i);sayCb(i,()=>{})});
+  app.querySelectorAll('.wd').forEach(s=>s.onclick=()=>{stop=true;app.querySelectorAll('.wd.sel').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');
+    const w=s.textContent.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g,''),m=lookup(w);$('#gl').innerHTML=`<b class="en">${esc(w)}</b>${m?` — <span>${esc(m)}</span>`:''}`;$('#gl').classList.add('has');
+    setHero(+s.closest('.sn').dataset.i);wordCard(w)});
   app.querySelector('.back').onclick=()=>{stop=true;try{speechSynthesis.cancel()}catch(e){}u.reads.length>1?readList(u):unit(u)};
   $('#qs').onclick=()=>{stop=true;try{speechSynthesis.cancel()}catch(e){}start(u,'readq',x)};
   scrollTo(0,0);
